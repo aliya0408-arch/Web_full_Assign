@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To'lov - Tech House</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container">
+            <div>
+                <i class="fas fa-phone"></i> +998 90 123 45 67
+                <i class="fas fa-envelope" style="margin-left: 20px;"></i> info@techhouse.uz
+            </div>
+            <div>
+                <a href="about.html">Biz haqimizda</a>
+                <a href="contact.html">Bog'lanish</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-home"></i> Tech House
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html">Bosh Sahifa</a></li>
+                    <li><a href="shop.html">Do'kon</a></li>
+                    <li><a href="cart.html">Savat</a></li>
+                </ul>
+                
+                <div class="nav-icons">
+                    <a href="cart.html" class="icon-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge" id="cart-badge">0</span>
+                    </a>
+                    <a href="signin.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 14px;">Kirish</a>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="menu-overlay"></div>
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="index.html">Bosh Sahifa</a></li>
+            <li><a href="shop.html">Do'kon</a></li>
+            <li><a href="index.html#categories">Kategoriyalar</a></li>
+            <li><a href="index.html#membership">A'zolik</a></li>
+            <li><a href="about.html">Biz haqimizda</a></li>
+            <li><a href="contact.html">Aloqa</a></li>
+        </ul>
+    </div>
+
+    <section class="page-header">
+        <div class="container">
+            <h1><i class="fas fa-credit-card"></i> To'lov</h1>
+            <p>Buyurtmangizni rasmiylashtiring</p>
+                </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="grid-2" style="gap: 40px; align-items: start;">
+                <div>
+                    <div class="card" style="margin-bottom: 20px;">
+                        <div class="card-body">
+                            <h3 style="margin-bottom: 20px; color: var(--secondary-color);">
+                                <i class="fas fa-map-marker-alt"></i> Yetkazib Berish Manzili
+                            </h3>
+                            <form id="checkoutForm">
+                                <div class="form-group">
+                                    <label class="form-label">To'liq ism</label>
+                                    <input type="text" class="form-control" placeholder="Ismingiz va familiyangiz" required>
+                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Telefon raqami</label>
+                                    <input type="tel" class="form-control" placeholder="+998 __ ___ __ __" required>
+                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Shahar</label>
+                                    <select class="form-select" required>
+                                        <option>Toshkent</option>
+                                        <option>Samarqand</option>
+                                        <option>Buxoro</option>
+                                        <option>Farg'ona</option>
+                                    </select>
+                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Ko'cha va uy raqami</label>
+                                    <input type="text" class="form-control" placeholder="Manzil" required>
+                </div>
+                            </form>
+                </div>
+                </div>
+
+                    <div class="card" style="margin-bottom: 20px;">
+                        <div class="card-body">
+                            <h3 style="margin-bottom: 20px; color: var(--secondary-color);">
+                                <i class="fas fa-truck"></i> Yetkazib Berish Usuli
+                            </h3>
+                            <div style="display: flex; gap: 15px;">
+                                <label style="flex: 1; padding: 15px; border: 2px solid var(--primary-color); border-radius: 8px; cursor: pointer;">
+                                    <input type="radio" name="delivery" value="home" checked> Uyga Yetkazish
+                                </label>
+                                <label style="flex: 1; padding: 15px; border: 2px solid var(--light); border-radius: 8px; cursor: pointer;">
+                                    <input type="radio" name="delivery" value="pickup"> Do'kondan Olib Ketish
+                                </label>
+                </div>
+                </div>
+                </div>
+
+                    <div class="card">
+                        <div class="card-body">
+                            <h3 style="margin-bottom: 20px; color: var(--secondary-color);">
+                                <i class="fas fa-credit-card"></i> To'lov Usuli
+                            </h3>
+                            <div style="display: flex; flex-direction: column; gap: 10px;">
+                                <label style="padding: 15px; border: 2px solid var(--primary-color); border-radius: 8px; cursor: pointer;">
+                                    <input type="radio" name="payment" value="cash" checked> Naqd Pul
+                                </label>
+                                <label style="padding: 15px; border: 2px solid var(--light); border-radius: 8px; cursor: pointer;">
+                                    <input type="radio" name="payment" value="card"> Plastik Karta
+                                </label>
+                                <label style="padding: 15px; border: 2px solid var(--light); border-radius: 8px; cursor: pointer;">
+                                    <input type="radio" name="payment" value="online"> Online To'lov
+                                </label>
+                </div>
+                </div>
+                </div>
+                </div>
+
+                <div class="card" style="background: linear-gradient(135deg, var(--secondary-color) 0%, var(--primary-color) 100%); color: white;">
+                    <div class="card-body">
+                        <h3 style="margin-bottom: 20px; font-size: 24px; color: white;">Buyurtma Xulosasi</h3>
+                        <div id="order-items"></div>
+                        <div style="border-top: 2px solid rgba(255,255,255,0.3); margin: 20px 0; padding-top: 20px;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 15px;">
+                                <span>Mahsulotlar:</span>
+                                <span id="items-total">0 so'm</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 15px;">
+                                <span>Yetkazish:</span>
+                                <span>Bepul</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; font-size: 24px; font-weight: bold;">
+                                <span>Jami:</span>
+                                <span id="grand-total">0 so'm</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-success" style="width: 100%; padding: 15px; background: white; color: var(--success-color);" onclick="placeOrder()">
+                            <i class="fas fa-check-circle"></i> Buyurtma Berish
+                        </button>
+                    </div>
+                </div>
+                </div>
+                </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Tech House</h4>
+                    <p>Zamonaviy maishiy texnika</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Xizmatlar</h4>
+                    <ul>
+                        <li><a href="#">Yetkazib berish</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ma'lumot</h4>
+                    <ul>
+                        <li><a href="about.html">Biz haqimizda</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Aloqa</h4>
+                    <ul>
+                        <li><a href="tel:+998901234567">+998 90 123 45 67</a></li>
+                    </ul>
+                </div>
+                </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tech House</p>
+                </div>
+                </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+</html>

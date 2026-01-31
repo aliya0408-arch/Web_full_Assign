@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirish - Tech House</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-home"></i> Tech House
+                </a>
+                
+                <div class="nav-icons">
+                    <a href="index.html" class="btn btn-outline">
+                        <i class="fas fa-arrow-left"></i> Orqaga
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div style="min-height: 80vh; display: flex; align-items: center; justify-content: center; padding: 40px 20px;">
+        <div style="background: white; padding: 50px; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); max-width: 450px; width: 100%;">
+            <h1 style="text-align: center; font-size: 32px; margin-bottom: 30px; color: var(--secondary-color);">
+                <i class="fas fa-sign-in-alt"></i> Kirish
+            </h1>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label class="form-label">
+                        <i class="fas fa-envelope"></i> Elektron pochta
+                    </label>
+                    <input type="email" class="form-control" placeholder="email@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">
+                        <i class="fas fa-lock"></i> Parol
+                    </label>
+                    <input type="password" class="form-control" placeholder="••••••••" required>
+                </div>
+
+                <div class="form-group" style="display: flex; justify-content: space-between; align-items: center;">
+                    <label style="display: flex; align-items: center; gap: 8px;">
+                        <input type="checkbox">
+                        <span>Eslab qolish</span>
+                    </label>
+                    <a href="#" style="color: var(--primary-color); text-decoration: none;">Parolni unutdingizmi?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px; margin-top: 10px;">
+                    <i class="fas fa-sign-in-alt"></i> Kirish
+                </button>
+            </form>
+
+            <p style="text-align: center; margin-top: 25px; color: var(--gray);">
+                Hali ro'yxatdan o'tmaganmisiz? 
+                <a href="signup.html" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">Ro'yxatdan o'tish</a>
+            </p>
+        </div>
+    </div>
+
+    <footer style="margin-top: 0;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tech House</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

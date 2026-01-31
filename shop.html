@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do'kon - Tech House</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container">
+            <div>
+                <i class="fas fa-phone"></i> +998 90 123 45 67
+                <i class="fas fa-envelope" style="margin-left: 20px;"></i> info@techhouse.uz
+            </div>
+            <div>
+                <a href="about.html">Biz haqimizda</a>
+                <a href="contact.html">Bog'lanish</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-home"></i> Tech House
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html">Bosh Sahifa</a></li>
+                    <li><a href="shop.html" style="color: var(--primary-color);">Do'kon</a></li>
+                    <li><a href="index.html#categories">Kategoriyalar</a></li>
+                    <li><a href="index.html#membership">A'zolik</a></li>
+                    <li><a href="about.html">Biz haqimizda</a></li>
+                    <li><a href="contact.html">Aloqa</a></li>
+                </ul>
+                
+                <div class="nav-icons">
+                    <button class="icon-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="fas fa-heart"></i>
+                        <span class="badge" id="wishlist-badge">0</span>
+                    </button>
+                    <a href="cart.html" class="icon-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge" id="cart-badge">0</span>
+                    </a>
+                    <a href="signin.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 14px;">Kirish</a>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+                <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="menu-overlay"></div>
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="index.html">Bosh Sahifa</a></li>
+            <li><a href="shop.html">Do'kon</a></li>
+            <li><a href="index.html#categories">Kategoriyalar</a></li>
+            <li><a href="index.html#membership">A'zolik</a></li>
+            <li><a href="about.html">Biz haqimizda</a></li>
+            <li><a href="contact.html">Aloqa</a></li>
+        </ul>
+    </div>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Bizning Do'konimiz</h1>
+            <p>Barcha mahsulotlarni ko'ring va o'zingizga mosini tanlang</p>
+                </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div style="margin-bottom: 30px; text-align: center;">
+                <input type="text" id="search-input" class="form-control" placeholder="Mahsulot qidirish..." style="max-width: 600px; margin: 0 auto;">
+                </div>
+
+            <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 30px;">
+                <button class="btn btn-outline category-btn active" data-category="all">
+                    <i class="fas fa-th"></i> Barchasi
+                </button>
+                <button class="btn btn-outline category-btn" data-category="kitchen">
+                    <i class="fas fa-blender"></i> Oshxona
+                </button>
+                <button class="btn btn-outline category-btn" data-category="cleaning">
+                    <i class="fas fa-broom"></i> Tozalash
+                </button>
+                <button class="btn btn-outline category-btn" data-category="climate">
+                    <i class="fas fa-wind"></i> Iqlim
+                </button>
+                <button class="btn btn-outline category-btn" data-category="personal">
+                    <i class="fas fa-user"></i> Shaxsiy
+                </button>
+                <button class="btn btn-outline category-btn" data-category="smart">
+                    <i class="fas fa-lightbulb"></i> Aqlli Uy
+                </button>
+                </div>
+
+            <div class="grid-4" id="products-container">
+                <!-- Mahsulotlar JavaScript orqali yuklanadi -->
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Tech House</h4>
+                    <p>Zamonaviy maishiy texnika</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Xizmatlar</h4>
+                    <ul>
+                        <li><a href="#">Yetkazib berish</a></li>
+                        <li><a href="#">Kafolat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ma'lumot</h4>
+                    <ul>
+                        <li><a href="about.html">Biz haqimizda</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Aloqa</h4>
+                    <ul>
+                        <li><a href="tel:+998901234567">+998 90 123 45 67</a></li>
+                        <li><a href="contact.html">Bog'lanish</a></li>
+                    </ul>
+                </div>
+                </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tech House</p>
+                </div>
+                </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>

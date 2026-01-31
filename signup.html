@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ro'yxatdan O'tish - Tech House</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-home"></i> Tech House
+                </a>
+                
+                <div class="nav-icons">
+                    <a href="index.html" class="btn btn-outline">
+                        <i class="fas fa-arrow-left"></i> Orqaga
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div style="min-height: 80vh; display: flex; align-items: center; justify-content: center; padding: 40px 20px;">
+        <div style="background: white; padding: 50px; border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); max-width: 500px; width: 100%;">
+            <h1 style="text-align: center; font-size: 32px; margin-bottom: 30px; color: var(--secondary-color);">
+                <i class="fas fa-user-plus"></i> Ro'yxatdan O'tish
+            </h1>
+
+            <form id="signupForm">
+                <div class="form-group">
+                    <label class="form-label">
+                        <i class="fas fa-user"></i> To'liq ism
+                    </label>
+                    <input type="text" class="form-control" placeholder="Ismingiz va familiyangiz" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">
+                        <i class="fas fa-envelope"></i> Elektron pochta
+                    </label>
+                    <input type="email" class="form-control" placeholder="email@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">
+                        <i class="fas fa-phone"></i> Telefon raqami
+                    </label>
+                    <input type="tel" class="form-control" placeholder="+998 __ ___ __ __" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">
+                        <i class="fas fa-lock"></i> Parol
+                    </label>
+                    <input type="password" class="form-control" placeholder="Kamida 8 belgi" id="password" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">
+                        <i class="fas fa-lock"></i> Parolni tasdiqlash
+                    </label>
+                    <input type="password" class="form-control" placeholder="Parolni qayta kiriting" id="confirmPassword" required>
+                </div>
+
+                <div class="form-group">
+                    <label style="display: flex; align-items: start; gap: 8px;">
+                        <input type="checkbox" required>
+                        <span style="font-size: 14px; color: var(--gray);">
+                            Men Foydalanish shartlari va Maxfiylik siyosati bilan tanishdim va roziman
+                        </span>
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px; margin-top: 10px;">
+                    <i class="fas fa-user-plus"></i> Ro'yxatdan O'tish
+                </button>
+            </form>
+
+            <p style="text-align: center; margin-top: 25px; color: var(--gray);">
+                Allaqachon hisobingiz bormi? 
+                <a href="signin.html" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">Kirish</a>
+            </p>
+        </div>
+    </div>
+
+    <footer style="margin-top: 0;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tech House</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

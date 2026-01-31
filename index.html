@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech House - Maishiy Texnika va Aqlli Uy Jihozlari</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container">
+            <div>
+                <i class="fas fa-phone"></i> +998 90 123 45 67
+                <i class="fas fa-envelope" style="margin-left: 20px;"></i> info@techhouse.uz
+            </div>
+            <div>
+                <a href="about.html">Biz haqimizda</a>
+                <a href="contact.html">Bog'lanish</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-home"></i> Tech House
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html">Bosh Sahifa</a></li>
+                    <li><a href="shop.html">Do'kon</a></li>
+                    <li><a href="#categories">Kategoriyalar</a></li>
+                    <li><a href="#membership">A'zolik</a></li>
+                    <li><a href="about.html">Biz haqimizda</a></li>
+                    <li><a href="contact.html">Aloqa</a></li>
+                </ul>
+                
+                <div class="nav-icons">
+                    <button class="icon-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="fas fa-heart"></i>
+                        <span class="badge" id="wishlist-badge">0</span>
+                    </button>
+                    <a href="cart.html" class="icon-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge" id="cart-badge">0</span>
+                    </a>
+                    <a href="signin.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 14px;">Kirish</a>
+                    
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="menu-overlay"></div>
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="index.html">Bosh Sahifa</a></li>
+            <li><a href="shop.html">Do'kon</a></li>
+            <li><a href="#categories">Kategoriyalar</a></li>
+            <li><a href="#membership">A'zolik</a></li>
+            <li><a href="about.html">Biz haqimizda</a></li>
+            <li><a href="contact.html">Aloqa</a></li>
+        </ul>
+    </div>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div>
+                    <h1>Uyingizni Zamonaviy Texnika Bilan Jihozlang</h1>
+                    <p>Yuqori sifatli maishiy texnika va aqlli uy jihozlari - hamyonbop narxlarda</p>
+                    <a href="shop.html" class="btn btn-primary" style="margin-right: 15px;">
+                        <i class="fas fa-shopping-bag"></i> Xarid Qilish
+                    </a>
+                    <a href="#membership" class="btn btn-outline" style="background: white; color: #008982; border: none;">
+                        <i class="fas fa-star"></i> A'zolik Dasturi
+                    </a>
+                </div>
+                <div style="text-align: center;">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop" alt="Tech House" style="border-radius: 8px; max-width: 100%;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="categories">
+        <div class="container">
+            <h2 class="section-title">Mahsulot Kategoriyalari</h2>
+            <div class="grid-4">
+                <div class="card" style="text-align: center; cursor: pointer;" onclick="window.location.href='shop.html?category=kitchen'">
+                    <div style="padding: 40px;">
+                        <i class="fas fa-blender" style="font-size: 60px; color: var(--primary-color); margin-bottom: 20px;"></i>
+                        <h3 class="card-title">Oshxona Jihozlari</h3>
+                        <p class="card-text">Mikserlar, pechlar, blenderlar</p>
+                    </div>
+                </div>
+                
+                <div class="card" style="text-align: center; cursor: pointer;" onclick="window.location.href='shop.html?category=cleaning'">
+                    <div style="padding: 40px;">
+                        <i class="fas fa-broom" style="font-size: 60px; color: var(--primary-color); margin-bottom: 20px;"></i>
+                        <h3 class="card-title">Tozalash Texnikasi</h3>
+                        <p class="card-text">Changyutgichlar, tozalagichlar</p>
+                    </div>
+                </div>
+                
+                <div class="card" style="text-align: center; cursor: pointer;" onclick="window.location.href='shop.html?category=climate'">
+                    <div style="padding: 40px;">
+                        <i class="fas fa-wind" style="font-size: 60px; color: var(--primary-color); margin-bottom: 20px;"></i>
+                        <h3 class="card-title">Iqlim Texnikasi</h3>
+                        <p class="card-text">Konditsionerlar, isitgichlar</p>
+                    </div>
+                </div>
+                
+                <div class="card" style="text-align: center; cursor: pointer;" onclick="window.location.href='shop.html?category=smart'">
+                    <div style="padding: 40px;">
+                        <i class="fas fa-lightbulb" style="font-size: 60px; color: var(--primary-color); margin-bottom: 20px;"></i>
+                        <h3 class="card-title">Aqlli Uy</h3>
+                        <p class="card-text">Smart home qurilmalar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: white;">
+        <div class="container">
+            <h2 class="section-title">Ommabop Mahsulotlar</h2>
+            <div class="grid-4" id="featured-products">
+                <!-- Ommabop mahsulotlar JavaScript orqali yuklanadi -->
+            </div>
+            <div class="text-center mt-3">
+                <a href="shop.html" class="btn btn-secondary">
+                    Barcha Mahsulotlarni Ko'rish <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="membership" style="background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%); color: white;">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">A'zolik Dasturlari</h2>
+            <div class="grid-4">
+                <div class="card" style="background-color: rgba(255,255,255,0.1); color: white; backdrop-filter: blur(10px);">
+                    <div class="card-body">
+                        <div style="background: linear-gradient(135deg, #CD7F32, #B87333); padding: 8px 16px; border-radius: 20px; display: inline-block; margin-bottom: 20px; font-weight: bold;">BRONZA</div>
+                        <h3 class="card-title" style="color: white;">Bronza A'zolik</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: #CD7F32;"></i> Asosiy sodiqlik ballari</li>
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: #CD7F32;"></i> Chegirmalarga kirish</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card" style="background-color: rgba(255,255,255,0.1); color: white; backdrop-filter: blur(10px);">
+                    <div class="card-body">
+                        <div style="background: linear-gradient(135deg, #C0C0C0, #A8A8A8); padding: 8px 16px; border-radius: 20px; display: inline-block; margin-bottom: 20px; font-weight: bold;">KUMUSH</div>
+                        <h3 class="card-title" style="color: white;">Kumush A'zolik</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: #C0C0C0;"></i> Ko'proq sodiqlik ballari</li>
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: #C0C0C0;"></i> Ustuvor qo'llab-quvvatlash</li>
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: #C0C0C0;"></i> Oylik takliflar</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card" style="background-color: rgba(255,255,255,0.1); color: white; backdrop-filter: blur(10px);">
+                    <div class="card-body">
+                        <div style="background: linear-gradient(135deg, #FFD700, #FFA500); padding: 8px 16px; border-radius: 20px; display: inline-block; margin-bottom: 20px; font-weight: bold; color: #2C3E50;">OLTIN</div>
+                        <h3 class="card-title" style="color: white;">Oltin A'zolik</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: #FFD700;"></i> Eng yuqori ballari</li>
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: #FFD700;"></i> Bepul yetkazish</li>
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: #FFD700;"></i> VIP qo'llab-quvvatlash</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card" style="background-color: rgba(255,255,255,0.1); color: white; backdrop-filter: blur(10px);">
+                    <div class="card-body">
+                        <div style="background: linear-gradient(135deg, #8B5CF6, #6366F1); padding: 8px 16px; border-radius: 20px; display: inline-block; margin-bottom: 20px; font-weight: bold;">BIZNES</div>
+                        <h3 class="card-title" style="color: white;">Biznes Paket</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: #8B5CF6;"></i> Katta hajm</li>
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: #8B5CF6;"></i> Individual narxlar</li>
+                            <li style="margin-bottom: 10px;"><i class="fas fa-check" style="color: #8B5CF6;"></i> Shaxsiy menejer</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Tech House</h4>
+                    <p>Zamonaviy maishiy texnika va aqlli uy jihozlari</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Xizmatlar</h4>
+                    <ul>
+                        <li><a href="#">Yetkazib berish</a></li>
+                        <li><a href="#">O'rnatish</a></li>
+                        <li><a href="#">Kafolat</a></li>
+                        <li><a href="#">Qaytarish</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ma'lumot</h4>
+                    <ul>
+                        <li><a href="about.html">Biz haqimizda</a></li>
+                        <li><a href="shop.html">Do'konlar</a></li>
+                        <li><a href="#">Ish vaqti: 9:00-21:00</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Aloqa</h4>
+                    <ul>
+                        <li><a href="tel:+998901234567">+998 90 123 45 67</a></li>
+                        <li><a href="mailto:info@techhouse.uz">info@techhouse.uz</a></li>
+                        <li><a href="contact.html">Bog'lanish</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Tech House. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>
